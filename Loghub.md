@@ -37,5 +37,6 @@
 | Innopolis University|
 | PARIS 8 University|
 | Nankai University |
+| University of Hyderabad |
 
 
