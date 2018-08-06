@@ -69,5 +69,6 @@
 | IIT Guwahati |
 | National Institute of Informatics in Japan |
 | San Jose State University |
+| Conservatoire National des Arts et Métiers de Paris |
 
 
