@@ -3,6 +3,7 @@
 
 | Industrial organizations | 
 | :--- | 
+| Microsoft |
 | Huawei |
 | VMWare Research |
 | HSBC Hong Kong |
@@ -14,6 +15,10 @@
 |  Entinux Japan K.K. |
 | Blue Indico |
 | Metis |
+|  White Ops |
+| Delivion GmbH |
+| Business & Decision, North America |
+| National Bank of Canada |
 
 | Academic organizations| 
 | :--- | 
@@ -38,5 +43,13 @@
 | PARIS 8 University|
 | Nankai University |
 | University of Hyderabad |
+| BITS Pillani, India |
+| National Chung Hsing University |
+| Florida International University |
+| Technical University Berlin |
+| Anna University Chennai |
+|  Fiducia & GAD IT AG |
+| Polytechnique Montreal |
+| Sungkyunkwan University |
 
 
