@@ -19,6 +19,13 @@
 | Delivion GmbH |
 | Business & Decision, North America |
 | National Bank of Canada |
+| Legal Logger |
+| Everis |
+| Avalon Solutions |
+| TMC, Netherlands |
+| Aruba Networks |
+| Samsung R&D |
+| Renault |
 
 | Academic organizations| 
 | :--- | 
@@ -51,5 +58,16 @@
 |  Fiducia & GAD IT AG |
 | Polytechnique Montreal |
 | Sungkyunkwan University |
+| European University of Madrid |
+| Fudan University |
+| Murdoch University, Australia |
+| UA Austin |
+| Ecole Polytechnique Paris |
+| East China Normal University |
+| Tsinghua University |
+| University College Dublin, Ireland |
+| IIT Guwahati |
+| National Institute of Informatics in Japan |
+| San Jose State University |
 
 
