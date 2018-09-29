@@ -26,6 +26,16 @@
 | Aruba Networks |
 | Samsung R&D |
 | Renault |
+| Worldline |
+| Wipro Limited, Bangalore, India |
+| ChangelS, K.K. |
+| Qubole |
+| Energia Crescente (Milan) |
+| HCL Technologies |
+| Micro Focus |
+| Penta System Technology, Seoul |
+| UBS Card Center, Switzerland |
+| Revcon Oy |
 
 | Academic organizations| 
 | :--- | 
@@ -55,7 +65,7 @@
 | Florida International University |
 | Technical University Berlin |
 | Anna University Chennai |
-|  Fiducia & GAD IT AG |
+| Fiducia & GAD IT AG |
 | Polytechnique Montreal |
 | Sungkyunkwan University |
 | European University of Madrid |
@@ -70,5 +80,22 @@
 | National Institute of Informatics in Japan |
 | San Jose State University |
 | Conservatoire National des Arts et Métiers de Paris |
-
-
+| Fudan University | 
+| Hanoi University of Science and Technology |
+| FAST University |
+| JUST University |
+| Universidad Rafael Urdaneta | 
+| COMSATS University |
+| Indian Institute of Technology Patna |
+| Telecom Paristech |
+| Southern Connecticut State University |
+| Indian Institute of Technology BHU|
+| University of Milano-Bicocca |
+| Fraunhofer Institute for Algorithms and Scientific Computing |
+| Grenoble INP, France |
+| EPFL |
+| International Technological University |
+| University of Greenwich |
+| IIT Kanpur |
+| Nanjing University | 
+| University of China Academy and Science |
