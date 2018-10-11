@@ -80,7 +80,6 @@
 | National Institute of Informatics in Japan |
 | San Jose State University |
 | Conservatoire National des Arts et Métiers de Paris |
-| Fudan University | 
 | Hanoi University of Science and Technology |
 | FAST University |
 | JUST University |
@@ -99,3 +98,6 @@
 | IIT Kanpur |
 | Nanjing University | 
 | University of China Academy and Science |
+| Sun Yat-sen University |
+| The University of Melbourne |
+| Southwest Minzu University |
