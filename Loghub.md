@@ -36,6 +36,7 @@
 | Penta System Technology, Seoul |
 | UBS Card Center, Switzerland |
 | Revcon Oy |
+| Information & Data Security Solutions Co., Ltd. |
 
 | Academic organizations| 
 | :--- | 
