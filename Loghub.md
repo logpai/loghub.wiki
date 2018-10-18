@@ -6,6 +6,7 @@
 | Microsoft, India |
 | Huawei |
 | VMWare Research |
+| IBM, India |
 | HSBC Hong Kong |
 | New Relic |
 | Toga Networks |
