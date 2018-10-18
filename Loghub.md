@@ -1,9 +1,9 @@
 ## Organizations that request loghub datasets
 
-
 | Industrial organizations | 
 | :--- | 
-| Microsoft |
+| Microsoft Research, Beijing |
+| Microsoft, India |
 | Huawei |
 | VMWare Research |
 | HSBC Hong Kong |
