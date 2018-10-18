@@ -2,7 +2,7 @@
 
 | Industrial organizations | 
 | :--- | 
-| Microsoft Research, Beijing |
+| Microsoft Research |
 | Microsoft, India |
 | Huawei |
 | VMWare Research |
