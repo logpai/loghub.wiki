@@ -72,7 +72,7 @@
 | European University of Madrid |
 | Fudan University |
 | Murdoch University, Australia |
-| UA Austin |
+| UT Austin |
 | Ecole Polytechnique Paris |
 | East China Normal University |
 | Tsinghua University |
