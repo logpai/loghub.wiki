@@ -39,7 +39,7 @@
 | Revcon Oy |
 | Information & Data Security Solutions Co., Ltd. |
 
-| Academic organizations| 
+| Academic organizations (66) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -106,3 +106,4 @@
 | Arizona State University |
 | Tokyo City University |
 | Harbin Institute of Technology |
+| ETH Zurich |
