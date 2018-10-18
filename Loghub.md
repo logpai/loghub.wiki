@@ -104,3 +104,4 @@
 | Southwest Minzu University |
 | Arizona State University |
 | Tokyo City University |
+| Harbin Institute of Technology |
