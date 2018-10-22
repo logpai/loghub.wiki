@@ -108,3 +108,5 @@
 | Tokyo City University |
 | Harbin Institute of Technology |
 | ETH Zurich |
+| Shanghai Jiaotong University |
+| Concordia University, Canada |
