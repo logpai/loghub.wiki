@@ -40,7 +40,7 @@
 | Revcon Oy |
 | Information & Data Security Solutions Co., Ltd. |
 
-| Academic organizations (68) | 
+| Academic organizations (69) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -110,3 +110,4 @@
 | ETH Zurich |
 | Shanghai Jiaotong University |
 | Concordia University |
+| King Mongkut's University of Technology Thonburi |
