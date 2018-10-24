@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (37) | 
+| Industrial organizations (38) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -14,10 +14,10 @@
 | Atos Bull |
 | Seclover.com |
 | Kaiser Permanente |
-|  Entinux Japan K.K. |
+| Entinux Japan K.K. |
 | Blue Indico |
 | Metis |
-|  White Ops |
+| White Ops |
 | Delivion GmbH |
 | Business & Decision, North America |
 | National Bank of Canada |
@@ -39,8 +39,9 @@
 | UBS Card Center, Switzerland |
 | Revcon Oy |
 | Information & Data Security Solutions Co., Ltd. |
+| Bigdatascienceresearch.com |
 
-| Academic organizations (69) | 
+| Academic organizations (72) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -51,7 +52,7 @@
 | University of Hamburg| 
 | Guru Gobind Singh Indraprastha University |
 | TU Braunschweig |
-|INRIA Research Center |
+| INRIA Research Center |
 | The George Washington University|
 | UC Santa Barbara |
 | Wuhan University |
@@ -111,3 +112,6 @@
 | Shanghai Jiaotong University |
 | Concordia University |
 | King Mongkut's University of Technology Thonburi |
+| St. Pölten University of Applied Sciences |
+| Amravati University, India |
+| Beijing University of Posts and Telecommunications |
