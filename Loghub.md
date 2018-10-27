@@ -103,7 +103,7 @@
 | IIT Kanpur |
 | Nanjing University | 
 | University of China Academy and Science |
-| Sun Yat-sen University |
+| Sun Yat-Sen University |
 | The University of Melbourne |
 | Southwest Minzu University |
 | Arizona State University |
