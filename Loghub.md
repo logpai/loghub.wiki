@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (38) | 
+| Industrial organizations (39) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -40,6 +40,7 @@
 | Revcon Oy |
 | Information & Data Security Solutions Co., Ltd. |
 | Bigdatascienceresearch.com |
+| Zebrium |
 
 | Academic organizations (72) | 
 | :--- | 
