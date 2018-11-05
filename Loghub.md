@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (42) | 
+| Industrial organizations (43) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -44,8 +44,9 @@
 | Cinimex Data Lab, Russia | 
 | Apache Metron |
 | PingAn Group |
+| China Mobile |
 
-| Academic organizations (72) | 
+| Academic organizations (73) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -119,3 +120,4 @@
 | St. Pölten University of Applied Sciences |
 | Amravati University, India |
 | Beijing University of Posts and Telecommunications |
+| Queen's University, Canada |
