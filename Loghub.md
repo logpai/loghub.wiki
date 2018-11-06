@@ -46,7 +46,7 @@
 | PingAn Group |
 | China Mobile |
 
-| Academic organizations (73) | 
+| Academic organizations (75) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -121,3 +121,5 @@
 | Amravati University, India |
 | Beijing University of Posts and Telecommunications |
 | Queen's University, Canada |
+| National Research Nuclear University MEPhI |
+| Kanagawa Institute of Technology, Japan |
