@@ -106,7 +106,7 @@
 | University of Greenwich |
 | IIT Kanpur |
 | Nanjing University | 
-| University of China Academy and Science |
+| University of Chinese Academy of Sciences |
 | Sun Yat-Sen University |
 | The University of Melbourne |
 | Southwest Minzu University |
