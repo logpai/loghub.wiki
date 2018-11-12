@@ -46,7 +46,7 @@
 | PingAn Group |
 | China Mobile |
 
-| Academic organizations (75) | 
+| Academic organizations (77) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -123,3 +123,5 @@
 | Queen's University, Canada |
 | National Research Nuclear University MEPhI |
 | Kanagawa Institute of Technology, Japan |
+| University of Massachusetts Amherst  |
+| North China University Of Water Resources And Electric Power |
