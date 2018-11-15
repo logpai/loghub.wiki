@@ -46,7 +46,7 @@
 | PingAn Group |
 | China Mobile |
 
-| Academic organizations (78) | 
+| Academic organizations (80) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -126,3 +126,5 @@
 | University of Massachusetts Amherst  |
 | North China University Of Water Resources And Electric Power |
 | University of Luxembourg |
+| Nanjing University of Posts and Telecommunications |
+| China National Digital Switching System Engineering & Technological R&D Center |
