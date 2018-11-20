@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (43) | 
+| Industrial organizations (44) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -45,8 +45,10 @@
 | Apache Metron |
 | PingAn Group |
 | China Mobile |
+| Trend Micro |
+| International Cyber Security Federation |
 
-| Academic organizations (80) | 
+| Academic organizations (83) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -128,3 +130,6 @@
 | University of Luxembourg |
 | Nanjing University of Posts and Telecommunications |
 | China National Digital Switching System Engineering & Technological R&D Center |
+| İstanbul Okan University |
+| Shanghai Jiaotong University |
+| National University of Singapore |
