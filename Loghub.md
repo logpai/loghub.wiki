@@ -48,7 +48,7 @@
 | Trend Micro |
 | International Cyber Security Federation |
 
-| Academic organizations (83) | 
+| Academic organizations (82) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -131,5 +131,4 @@
 | Nanjing University of Posts and Telecommunications |
 | China National Digital Switching System Engineering & Technological R&D Center |
 | İstanbul Okan University |
-| Shanghai Jiaotong University |
 | National University of Singapore |
