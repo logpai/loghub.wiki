@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (44) | 
+| Industrial organizations (46) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -47,6 +47,8 @@
 | China Mobile |
 | Trend Micro |
 | International Cyber Security Federation |
+| Red Hat |
+| Arista Networks |
 
 | Academic organizations (82) | 
 | :--- | 
