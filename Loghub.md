@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (48) | 
+| Industrial organizations (50) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -51,8 +51,10 @@
 | Arista Networks |
 | Ericsson |
 | Mobigen, Korean |
+| Mediatek |
+| Linux Kernel Organization |
 
-| Academic organizations (83) | 
+| Academic organizations (84) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -137,3 +139,4 @@
 | İstanbul Okan University |
 | National University of Singapore |
 | University of Lethbridge |
+| Shiv Nadar University, India |
