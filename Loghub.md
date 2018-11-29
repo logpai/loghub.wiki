@@ -54,7 +54,7 @@
 | Mediatek |
 | Linux Kernel Organization |
 
-| Academic organizations (84) | 
+| Academic organizations (85) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -140,3 +140,4 @@
 | National University of Singapore |
 | University of Lethbridge |
 | Shiv Nadar University, India |
+| Federal University of Amazonas |
