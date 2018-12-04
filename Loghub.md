@@ -141,3 +141,4 @@
 | University of Lethbridge |
 | Shiv Nadar University, India |
 | Federal University of Amazonas |
+| Beihang University |
