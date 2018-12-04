@@ -54,7 +54,7 @@
 | Mediatek |
 | Linux Kernel Organization |
 
-| Academic organizations (85) | 
+| Academic organizations (87) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -142,3 +142,4 @@
 | Shiv Nadar University, India |
 | Federal University of Amazonas |
 | Beihang University |
+| KTH Royal Institute of Technology in Stockholm |
