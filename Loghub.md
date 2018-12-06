@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (50) | 
+| Industrial organizations (51) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
