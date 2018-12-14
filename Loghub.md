@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (51) | 
+| Industrial organizations (52) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -53,6 +53,7 @@
 | Mobigen, Korean |
 | Mediatek |
 | Linux Kernel Organization |
+| NCS Pte Ltd, Singapore |
 
 | Academic organizations (91) | 
 | :--- | 
