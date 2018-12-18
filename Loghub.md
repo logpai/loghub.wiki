@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (52) | 
+| Industrial organizations (53) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -54,8 +54,9 @@
 | Mediatek |
 | Linux Kernel Organization |
 | NCS Pte Ltd, Singapore |
+| Element AI |
 
-| Academic organizations (91) | 
+| Academic organizations (92) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -148,5 +149,5 @@
 | Anna University, India |
 | Kadir Has Üniversitesi |
 | Technische Universität Berlin |
-
+| Ecole Polytechnique de Montreal |
 
