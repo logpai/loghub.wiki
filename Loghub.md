@@ -56,7 +56,7 @@
 | NCS Pte Ltd, Singapore |
 | Element AI |
 
-| Academic organizations (94) | 
+| Academic organizations (96) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -152,4 +152,5 @@
 | Ecole Polytechnique de Montreal |
 | Mugla Sitki Kocman University, Turkey |
 | Instituto Federal do Sudeste de Minas Gerais |
-
+| InterMaths |
+| International University of Rabat |
