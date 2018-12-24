@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (53) | 
+| Industrial organizations (54) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -55,6 +55,7 @@
 | Linux Kernel Organization |
 | NCS Pte Ltd, Singapore |
 | Element AI |
+| China Unicom |
 
 | Academic organizations (96) | 
 | :--- | 
