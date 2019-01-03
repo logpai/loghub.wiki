@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (55) | 
+| Industrial organizations (56) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -57,8 +57,9 @@
 | Element AI |
 | China Unicom |
 | Ilyeum Lab, France |
+| MasterCard |
 
-| Academic organizations (96) | 
+| Academic organizations (98) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -156,3 +157,5 @@
 | Instituto Federal do Sudeste de Minas Gerais |
 | InterMaths |
 | International University of Rabat |
+| Nagoya University, Japan |
+| Ben-Gurion University |
