@@ -59,7 +59,7 @@
 | Ilyeum Lab, France |
 | MasterCard |
 
-| Academic organizations (98) | 
+| Academic organizations (103) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -159,3 +159,8 @@
 | International University of Rabat |
 | Nagoya University, Japan |
 | Ben-Gurion University |
+| MVGR College of Engineering, Vizianagaram |
+| Northwestern Polytechnical University, China |
+| University Pierre and Marie CURIE, France |
+| Yonsei University |
+| SouthEast University |
