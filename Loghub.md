@@ -59,7 +59,7 @@
 | Ilyeum Lab, France |
 | MasterCard |
 
-| Academic organizations (104) | 
+| Academic organizations (107) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -164,4 +164,7 @@
 | University Pierre and Marie CURIE, France |
 | Yonsei University |
 | SouthEast University |
-|  Academy of Cryptogaphy Techniques, Vietnam |
+| Academy of Cryptogaphy Techniques, Vietnam |
+| Ryerson University |
+| University of Rhode Island |
+| Monterrey Institute of Technology and Higher Education, Mexico |
