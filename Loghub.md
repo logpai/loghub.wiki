@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (57) | 
+| Industrial organizations (59) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -59,8 +59,10 @@
 | Ilyeum Lab, France |
 | MasterCard |
 | Unomaly.com |
+| Accel Frontlline Limited |
+| Rapid7 |
 
-| Academic organizations (109) | 
+| Academic organizations (110) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -171,3 +173,4 @@
 | Monterrey Institute of Technology and Higher Education, Mexico |
 | Ocean University of China |
 | Nanchang University |
+| Macquaire University |
