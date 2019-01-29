@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (59) | 
+| Industrial organizations (60) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -61,6 +61,7 @@
 | Unomaly.com |
 | Accel Frontlline Limited |
 | Rapid7 |
+| DutchSec |
 
 | Academic organizations (110) | 
 | :--- | 
