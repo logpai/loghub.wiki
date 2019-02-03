@@ -63,7 +63,7 @@
 | Rapid7 |
 | DutchSec |
 
-| Academic organizations (110) | 
+| Academic organizations (111) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -175,3 +175,4 @@
 | Ocean University of China |
 | Nanchang University |
 | Macquaire University |
+| Stockholm University, Sweden |
