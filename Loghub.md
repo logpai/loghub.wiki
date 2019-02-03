@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (60) | 
+| Industrial organizations (61) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -62,8 +62,9 @@
 | Accel Frontlline Limited |
 | Rapid7 |
 | DutchSec |
+| Nvidia |
 
-| Academic organizations (111) | 
+| Academic organizations (112) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -176,3 +177,4 @@
 | Nanchang University |
 | Macquaire University |
 | Stockholm University, Sweden |
+| Stony Brook University, USA |
