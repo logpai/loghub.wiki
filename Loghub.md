@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (62) | 
+| Industrial organizations (64) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -64,6 +64,8 @@
 | DutchSec |
 | Nvidia |
 | Tata Consultancy Services Limited |
+| AITechnologies.co |
+| Societe Generale Global Solutions Center, India |
 
 | Academic organizations (112) | 
 | :--- | 
