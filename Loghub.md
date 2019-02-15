@@ -67,7 +67,7 @@
 | AITechnologies.co |
 | Societe Generale Global Solutions Center, India |
 
-| Academic organizations (112) | 
+| Academic organizations (114) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -181,3 +181,5 @@
 | Macquaire University |
 | Stockholm University, Sweden |
 | Stony Brook University, USA |
+| DRDO Organisation, India | 
+| University of Exeter |
