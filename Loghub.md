@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (64) | 
+| Industrial organizations (66) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -66,8 +66,10 @@
 | Tata Consultancy Services Limited |
 | AITechnologies.co |
 | Societe Generale Global Solutions Center, India |
+| Stepxy.com |
+| Contact Centre Solutions |
 
-| Academic organizations (115) | 
+| Academic organizations (118) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -184,3 +186,6 @@
 | DRDO Organisation, India | 
 | University of Exeter |
 | Northeastern University of China |
+| ENSEEIHT, France | 
+| Southern Connecticut State University |
+| Information Technology University |
