@@ -69,7 +69,7 @@
 | Stepxy.com |
 | Contact Centre Solutions |
 
-| Academic organizations (118) | 
+| Academic organizations (119) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
