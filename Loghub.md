@@ -69,7 +69,7 @@
 | Stepxy.com |
 | Contact Centre Solutions |
 
-| Academic organizations (119) | 
+| Academic organizations (120) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -190,3 +190,4 @@
 | Southern Connecticut State University |
 | Information Technology University |
 | New York Institute of Technology |
+| McMaster University |
