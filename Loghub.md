@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (67) | 
+| Industrial organizations (68) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -69,6 +69,7 @@
 | Stepxy.com |
 | Contact Centre Solutions |
 | AsiaInfo Technologies Limited |
+| Adobe Research |
 
 | Academic organizations (121) | 
 | :--- | 
