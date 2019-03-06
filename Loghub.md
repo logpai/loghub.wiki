@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (68) | 
+| Industrial organizations (70) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -70,8 +70,10 @@
 | Contact Centre Solutions |
 | AsiaInfo Technologies Limited |
 | Adobe Research |
+| JM Family Enterprises |
+| BMW |
 
-| Academic organizations (121) | 
+| Academic organizations (123) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -194,3 +196,5 @@
 | New York Institute of Technology |
 | McMaster University |
 | Vellore Institute of Technology |
+| Dublin Institute of Technology, Ireland |
+| Veermata Jijabai Technological Institute |
