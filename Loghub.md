@@ -73,7 +73,7 @@
 | JM Family Enterprises |
 | BMW |
 
-| Academic organizations (123) | 
+| Academic organizations (124) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -198,3 +198,4 @@
 | Vellore Institute of Technology |
 | Dublin Institute of Technology, Ireland |
 | Veermata Jijabai Technological Institute |
+| Xidian University |
