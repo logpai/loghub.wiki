@@ -73,7 +73,7 @@
 | JM Family Enterprises |
 | BMW |
 
-| Academic organizations (125) | 
+| Academic organizations (126) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -200,3 +200,4 @@
 | Veermata Jijabai Technological Institute |
 | Xidian University |
 | Tongji University |
+| Kennesaw State University, USA | 
