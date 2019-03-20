@@ -73,7 +73,7 @@
 | JM Family Enterprises |
 | BMW |
 
-| Academic organizations (126) | 
+| Academic organizations (129) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -201,3 +201,6 @@
 | Xidian University |
 | Tongji University |
 | Kennesaw State University, USA | 
+| Peking University |
+| Università degli Studi di Milano, Italy |
+| Muğla Sıtkı Koçman University, Turkey |
