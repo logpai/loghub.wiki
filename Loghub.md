@@ -73,7 +73,7 @@
 | JM Family Enterprises |
 | BMW |
 
-| Academic organizations (130) | 
+| Academic organizations (132) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -205,3 +205,5 @@
 | Università degli Studi di Milano, Italy |
 | Muğla Sıtkı Koçman University, Turkey |
 | University of Crete, Greece |
+| Universidad Politécnica de Madrid |
+| Civil Aviation University of China |
