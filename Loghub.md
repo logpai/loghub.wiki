@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (70) | 
+| Industrial organizations (72) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -72,6 +72,8 @@
 | Adobe Research |
 | JM Family Enterprises |
 | BMW |
+| Scalian Groupe, France |
+| Elastic.co |
 
 | Academic organizations (132) | 
 | :--- | 
