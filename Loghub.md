@@ -75,7 +75,7 @@
 | Scalian Groupe, France |
 | Elastic.co |
 
-| Academic organizations (132) | 
+| Academic organizations (133) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -209,3 +209,4 @@
 | University of Crete, Greece |
 | Universidad Politécnica de Madrid |
 | Civil Aviation University of China |
+| Southwest Jiaotong University, China |
