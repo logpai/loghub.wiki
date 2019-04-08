@@ -75,7 +75,7 @@
 | Scalian Groupe, France |
 | Elastic.co |
 
-| Academic organizations (137) | 
+| Academic organizations (138) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -85,7 +85,7 @@
 | Indraprastha University | 
 | University of Hamburg| 
 | Guru Gobind Singh Indraprastha University |
-| TU Braunschweig |
+| Technische Universität Braunschweig, Germany |
 | INRIA Research Center |
 | The George Washington University|
 | UC Santa Barbara |
@@ -214,3 +214,4 @@
 | University of Science and Technology of Oran, Algeria |
 | University of San Francisco |
 | Rochester Institute of Technology |
+| Technological University Dublin, Ireland |
