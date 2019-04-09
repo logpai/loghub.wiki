@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (72) | 
+| Industrial organizations (73) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -74,6 +74,7 @@
 | BMW |
 | Scalian Groupe, France |
 | Elastic.co |
+| Chinatelecom Fufu Information Technology |
 
 | Academic organizations (138) | 
 | :--- | 
@@ -101,7 +102,6 @@
 | BITS Pillani, India |
 | National Chung Hsing University |
 | Florida International University |
-| Technical University Berlin |
 | Anna University Chennai |
 | Fiducia & GAD IT AG |
 | Polytechnique Montreal |
@@ -215,3 +215,4 @@
 | University of San Francisco |
 | Rochester Institute of Technology |
 | Technological University Dublin, Ireland |
+|  IMT Atlantique, France |
