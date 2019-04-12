@@ -76,7 +76,7 @@
 | Elastic.co |
 | Chinatelecom Fufu Information Technology |
 
-| Academic organizations (138) | 
+| Academic organizations (140) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -216,3 +216,5 @@
 | Rochester Institute of Technology |
 | Technological University Dublin, Ireland |
 |  IMT Atlantique, France |
+| University of Pennsylvania |
+| Northwest Normal University, China |
