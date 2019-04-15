@@ -145,7 +145,7 @@
 | Tokyo City University |
 | Harbin Institute of Technology |
 | ETH Zurich |
-| Shanghai Jiaotong University |
+| Shanghai Jiao Tong University |
 | Concordia University |
 | King Mongkut's University of Technology Thonburi |
 | St. Pölten University of Applied Sciences |
