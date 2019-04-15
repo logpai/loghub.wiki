@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (73) | 
+| Industrial organizations (75) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -75,6 +75,8 @@
 | Scalian Groupe, France |
 | Elastic.co |
 | Chinatelecom Fufu Information Technology |
+| Business-intelligence of Oriental Nations Corporation Ltd. |
+| Securboration, Inc. |
 
 | Academic organizations (140) | 
 | :--- | 
