@@ -78,7 +78,7 @@
 | Business-intelligence of Oriental Nations Corporation Ltd. |
 | Securboration, Inc. |
 
-| Academic organizations (140) | 
+| Academic organizations (142) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -220,3 +220,5 @@
 |  IMT Atlantique, France |
 | University of Pennsylvania |
 | Northwest Normal University, China |
+| Brown University |
+| National Chenchi University, Taiwan |
