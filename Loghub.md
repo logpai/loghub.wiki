@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (75) | 
+| Industrial organizations (76) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -77,8 +77,9 @@
 | Chinatelecom Fufu Information Technology |
 | Business-intelligence of Oriental Nations Corporation Ltd. |
 | Securboration, Inc. |
+| Wavestone.com |
 
-| Academic organizations (142) | 
+| Academic organizations (143) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -222,3 +223,4 @@
 | Northwest Normal University, China |
 | Brown University |
 | National Chenchi University, Taiwan |
+| University of Mohaghegh Ardabili |
