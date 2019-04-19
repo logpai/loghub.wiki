@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (76) | 
+| Industrial organizations (77) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -78,6 +78,7 @@
 | Business-intelligence of Oriental Nations Corporation Ltd. |
 | Securboration, Inc. |
 | Wavestone.com |
+| H3C Technologies Co., Limited |
 
 | Academic organizations (143) | 
 | :--- | 
