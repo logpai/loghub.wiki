@@ -80,7 +80,7 @@
 | Wavestone.com |
 | H3C Technologies Co., Limited |
 
-| Academic organizations (143) | 
+| Academic organizations (145) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -225,3 +225,5 @@
 | Brown University |
 | National Chenchi University, Taiwan |
 | University of Mohaghegh Ardabili |
+| University of Jeddah |
+| University of Cambridge |
