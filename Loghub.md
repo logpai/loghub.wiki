@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (77) | 
+| Industrial organizations (78) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -79,8 +79,9 @@
 | Securboration, Inc. |
 | Wavestone.com |
 | H3C Technologies Co., Limited |
+| Prodapt Solutions Private Limited |
 
-| Academic organizations (145) | 
+| Academic organizations (147) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -227,3 +228,5 @@
 | University of Mohaghegh Ardabili |
 | University of Jeddah |
 | University of Cambridge |
+| JSS Academy of Technical Education, India |
+| Indraprastha Institute of Information Technology Delhi, India |
