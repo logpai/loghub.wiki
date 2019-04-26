@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (78) | 
+| Industrial organizations (80) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -80,6 +80,8 @@
 | Wavestone.com |
 | H3C Technologies Co., Limited |
 | Prodapt Solutions Private Limited |
+| Booz Allen Hamilton |
+| Ascend.io |
 
 | Academic organizations (147) | 
 | :--- | 
