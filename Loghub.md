@@ -83,7 +83,7 @@
 | Booz Allen Hamilton |
 | Ascend.io |
 
-| Academic organizations (147) | 
+| Academic organizations (150) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -232,3 +232,6 @@
 | University of Cambridge |
 | JSS Academy of Technical Education, India |
 | Indraprastha Institute of Information Technology Delhi, India |
+| R.V. College of Engineering (RVCE), India |
+| University of Waterloo |
+| National Chiao-Tung University, Taiwan |
