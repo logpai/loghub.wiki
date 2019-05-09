@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (83) | 
+| Industrial organizations (86) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -85,8 +85,11 @@
 | Synx.co, Mexico |
 | Neo4j |
 | Masvis, Italy |
+| Posco ICT Co Ltd, Korea |
+| TIAA, USA |
+| Hitachi Vantara |
 
-| Academic organizations (155) | 
+| Academic organizations (156) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -243,3 +246,4 @@
 | Daegu Gyeongbuk Institute of Science and Technology (DGIST), Korea |
 | University at Albany, SUNY |
 | Hunan University, China |
+| Tecnológico de Monterrey, Mexico |
