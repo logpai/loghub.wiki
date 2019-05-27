@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (86) | 
+| Industrial organizations (87) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -88,8 +88,9 @@
 | Posco ICT Co Ltd, Korea |
 | TIAA, USA |
 | Hitachi Vantara |
+| Sumo Logic |
 
-| Academic organizations (156) | 
+| Academic organizations (160) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -247,3 +248,7 @@
 | University at Albany, SUNY |
 | Hunan University, China |
 | Tecnológico de Monterrey, Mexico |
+| Southwest University, China |
+| Kadir Has University, Turkey |
+| Symbiosis Institute of Computer Studies and Research, India |
+| Jawaharlal Nehru University, India |
