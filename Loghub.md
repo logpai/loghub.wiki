@@ -1,6 +1,6 @@
 ## Organizations that request loghub datasets
 
-| Industrial organizations (87) | 
+| Industrial organizations (101) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -89,8 +89,22 @@
 | TIAA, USA |
 | Hitachi Vantara |
 | Sumo Logic |
+| Squirro.com |
+| Unicredit Bank |
+| Wipro.com |
+| AI Technologies.Co |
+| Guild AI |
+| Atos.net |
+| Luure.ai |
+| Aleph Archives |
+| Guavus - Thales Group |
+| Splunk.com |
+| Intuit Inc. |
+| Juniper Networks |
+| Pratt & Whitney |
+| Department for Work and Pensions (DWP), UK |
 
-| Academic organizations (160) | 
+| Academic organizations (185) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -229,7 +243,7 @@
 | University of San Francisco |
 | Rochester Institute of Technology |
 | Technological University Dublin, Ireland |
-|  IMT Atlantique, France |
+| IMT Atlantique, France |
 | University of Pennsylvania |
 | Northwest Normal University, China |
 | Brown University |
@@ -252,3 +266,29 @@
 | Kadir Has University, Turkey |
 | Symbiosis Institute of Computer Studies and Research, India |
 | Jawaharlal Nehru University, India |
+| RWTH Aachen University, German |
+| VIT University, India |
+| Nankai University |
+| University of Hong Kong |
+| Korea University |
+| University of California, Berkeley |
+| Brunel University London |
+| Indian Institute of Management Calcutta |
+| Hanyang University, Korea |
+| Sree Vidyanikethan Educational Institutions, India |
+| University of Newcastle, Australia |
+| University of South Florida |
+| University of Florida |
+| Southeast University, China |
+| University of Patras, Greece |
+| University of Maryland, Baltimore County |
+| Louisiana Tech University |
+| Far Eastern Federal University |
+| Politechnika Wrocławska, Poland |
+| Baden-Wuerttemberg Cooperative State University Stuttgart, German |
+| Nanjing University of Aeronautics and Astronautics |
+| University of Virginia |
+| Universidade de Coimbra, Portugal |
+| Athlone Institute of Technology - AIT, Ireland |
+| University of Maryland's |
+
