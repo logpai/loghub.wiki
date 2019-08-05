@@ -104,7 +104,7 @@
 | Pratt & Whitney |
 | Department for Work and Pensions (DWP), UK |
 
-| Academic organizations (185) | 
+| Academic organizations (194) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -291,4 +291,13 @@
 | Universidade de Coimbra, Portugal |
 | Athlone Institute of Technology - AIT, Ireland |
 | University of Maryland's |
+| Zhejiang University |
+| Queen's University |
+| Jinan University, China |
+| Jiangnan University, China |
+| Universitas Katolik Parahyangan |
+| China University Application Center |
+| University of Toulouse, France |
+| Ecole Nationale des Sciences de l'Informatique |
+| Amrita Vishwa Vidyapeetham |
 
