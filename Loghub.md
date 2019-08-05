@@ -1,5 +1,11 @@
 ## Organizations that request loghub datasets
 
++ [Industrial organizations](#Industrial-organizations)
++ [Academic organizations](#Academic-organizations)
+
+
+### Industrial organizations
+
 | Industrial organizations (101) | 
 | :--- | 
 | Microsoft Research |
@@ -103,6 +109,9 @@
 | Juniper Networks |
 | Pratt & Whitney |
 | Department for Work and Pensions (DWP), UK |
+
+
+### Academic organizations
 
 | Academic organizations (194) | 
 | :--- | 
