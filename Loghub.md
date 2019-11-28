@@ -6,7 +6,7 @@
 
 ### Industrial organizations
 
-| Industrial organizations (101) | 
+| Industrial organizations (105) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -109,11 +109,14 @@
 | Juniper Networks |
 | Pratt & Whitney |
 | Department for Work and Pensions (DWP), UK |
-
+| European Organization for Nuclear Research |
+| Booz Allen Hamilton |
+| Kodops |
+| Siemens |
 
 ### Academic organizations
 
-| Academic organizations (194) | 
+| Academic organizations (203) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -309,4 +312,12 @@
 | University of Toulouse, France |
 | Ecole Nationale des Sciences de l'Informatique |
 | Amrita Vishwa Vidyapeetham |
-
+| Università politecnica delle Marche |
+| Università degli Studi di Roma "Tor Vergata" |
+| University of Lincoln |
+| Louisville university |
+| Silesian University of Technology, Poland |
+| Mangalore university, Karnataka, India |
+| National Institute of Technology Calicut, India |
+| IMT Lille Douai, France |
+| United Technologies Research Center, Ireland |
