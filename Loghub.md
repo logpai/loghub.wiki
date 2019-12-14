@@ -6,7 +6,7 @@
 
 ### Industrial organizations
 
-| Industrial organizations (105) | 
+| Industrial organizations (111) | 
 | :--- | 
 | Microsoft Research |
 | Microsoft, India |
@@ -113,10 +113,16 @@
 | Booz Allen Hamilton |
 | Kodops |
 | Siemens |
+| dahee.com.cn |
+| Seven Principles AG |
+| European Space Agency |
+| Etstur |
+| Amrita Vishwa VidyaPeetham, Bangalore, India |
+| National Institute of Nuclear Physics of Italy |
 
 ### Academic organizations
 
-| Academic organizations (203) | 
+| Academic organizations (211) | 
 | :--- | 
 | The Chinese University of Hong Kong |
 | University of Utah |
@@ -322,3 +328,11 @@
 | IMT Lille Douai, France |
 | United Technologies Research Center, Ireland |
 | Chongqing University, China |
+| Universidad ORT Uruguay |
+| Harvard University |
+| Chengdu University of science and technology |
+| SiChuan University |
+| Shandong Normal University |
+| Center China Normal university |
+| Shandong Normal University |
+| Covenant University, Nigeria |
