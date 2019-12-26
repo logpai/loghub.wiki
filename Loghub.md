@@ -6,333 +6,336 @@
 
 ### Industrial organizations
 
-| Industrial organizations (111) | 
-| :--- | 
-| Microsoft Research |
-| Microsoft, India |
-| Huawei |
-| VMWare Research |
-| IBM, India |
-| IBM, US |
-| HSBC Hong Kong |
-| New Relic |
-| Toga Networks |
-| Atos Bull |
-| Seclover.com |
-| Kaiser Permanente |
-| Entinux Japan K.K. |
-| Blue Indico |
-| Metis |
-| White Ops |
-| Delivion GmbH |
-| Business & Decision, North America |
-| National Bank of Canada |
-| Legal Logger |
-| Everis |
-| Avalon Solutions |
-| TMC, Netherlands |
-| Aruba Networks |
-| Samsung R&D |
-| Renault |
-| Worldline |
-| Wipro Limited, Bangalore, India |
-| ChangelS, K.K. |
-| Qubole |
-| Energia Crescente (Milan) |
-| HCL Technologies |
-| Micro Focus |
-| Penta System Technology, Seoul |
-| UBS Card Center, Switzerland |
-| Revcon Oy |
-| Information & Data Security Solutions Co., Ltd. |
-| Bigdatascienceresearch.com |
-| Zebrium |
-| Cinimex Data Lab, Russia | 
-| Apache Metron |
-| PingAn Group |
-| China Mobile |
-| Trend Micro |
-| International Cyber Security Federation |
-| Red Hat |
-| Arista Networks |
-| Ericsson |
-| Mobigen, Korean |
-| Mediatek |
-| Linux Kernel Organization |
-| NCS Pte Ltd, Singapore |
-| Element AI |
-| China Unicom |
-| Ilyeum Lab, France |
-| MasterCard |
-| Unomaly.com |
-| Accel Frontlline Limited |
-| Rapid7 |
-| DutchSec |
-| Nvidia |
-| Tata Consultancy Services Limited |
-| AITechnologies.co |
-| Societe Generale Global Solutions Center, India |
-| Stepxy.com |
-| Contact Centre Solutions |
-| AsiaInfo Technologies Limited |
-| Adobe Research |
-| JM Family Enterprises |
-| BMW |
-| Scalian Groupe, France |
-| Elastic.co |
-| Chinatelecom Fufu Information Technology |
+| Industrial organizations (111)                             |
+| :--------------------------------------------------------- |
+| Microsoft Research                                         |
+| Microsoft, India                                           |
+| Huawei                                                     |
+| VMWare Research                                            |
+| IBM, India                                                 |
+| IBM, US                                                    |
+| HSBC Hong Kong                                             |
+| New Relic                                                  |
+| Toga Networks                                              |
+| Atos Bull                                                  |
+| Seclover.com                                               |
+| Kaiser Permanente                                          |
+| Entinux Japan K.K.                                         |
+| Blue Indico                                                |
+| Metis                                                      |
+| White Ops                                                  |
+| Delivion GmbH                                              |
+| Business & Decision, North America                         |
+| National Bank of Canada                                    |
+| Legal Logger                                               |
+| Everis                                                     |
+| Avalon Solutions                                           |
+| TMC, Netherlands                                           |
+| Aruba Networks                                             |
+| Samsung R&D                                                |
+| Renault                                                    |
+| Worldline                                                  |
+| Wipro Limited, Bangalore, India                            |
+| ChangelS, K.K.                                             |
+| Qubole                                                     |
+| Energia Crescente (Milan)                                  |
+| HCL Technologies                                           |
+| Micro Focus                                                |
+| Penta System Technology, Seoul                             |
+| UBS Card Center, Switzerland                               |
+| Revcon Oy                                                  |
+| Information & Data Security Solutions Co., Ltd.            |
+| Bigdatascienceresearch.com                                 |
+| Zebrium                                                    |
+| Cinimex Data Lab, Russia                                   |
+| Apache Metron                                              |
+| PingAn Group                                               |
+| China Mobile                                               |
+| Trend Micro                                                |
+| International Cyber Security Federation                    |
+| Red Hat                                                    |
+| Arista Networks                                            |
+| Ericsson                                                   |
+| Mobigen, Korean                                            |
+| Mediatek                                                   |
+| Linux Kernel Organization                                  |
+| NCS Pte Ltd, Singapore                                     |
+| Element AI                                                 |
+| China Unicom                                               |
+| Ilyeum Lab, France                                         |
+| MasterCard                                                 |
+| Unomaly.com                                                |
+| Accel Frontlline Limited                                   |
+| Rapid7                                                     |
+| DutchSec                                                   |
+| Nvidia                                                     |
+| Tata Consultancy Services Limited                          |
+| AITechnologies.co                                          |
+| Societe Generale Global Solutions Center, India            |
+| Stepxy.com                                                 |
+| Contact Centre Solutions                                   |
+| AsiaInfo Technologies Limited                              |
+| Adobe Research                                             |
+| JM Family Enterprises                                      |
+| BMW                                                        |
+| Scalian Groupe, France                                     |
+| Elastic.co                                                 |
+| Chinatelecom Fufu Information Technology                   |
 | Business-intelligence of Oriental Nations Corporation Ltd. |
-| Securboration, Inc. |
-| Wavestone.com |
-| H3C Technologies Co., Limited |
-| Prodapt Solutions Private Limited |
-| Booz Allen Hamilton |
-| Ascend.io |
-| Synx.co, Mexico |
-| Neo4j |
-| Masvis, Italy |
-| Posco ICT Co Ltd, Korea |
-| TIAA, USA |
-| Hitachi Vantara |
-| Sumo Logic |
-| Squirro.com |
-| Unicredit Bank |
-| Wipro.com |
-| AI Technologies.Co |
-| Guild AI |
-| Atos.net |
-| Luure.ai |
-| Aleph Archives |
-| Guavus - Thales Group |
-| Splunk.com |
-| Intuit Inc. |
-| Juniper Networks |
-| Pratt & Whitney |
-| Department for Work and Pensions (DWP), UK |
-| European Organization for Nuclear Research |
-| Booz Allen Hamilton |
-| Kodops |
-| Siemens |
-| dahee.com.cn |
-| Seven Principles AG |
-| European Space Agency |
-| Etstur |
-| Amrita Vishwa VidyaPeetham, Bangalore, India |
-| National Institute of Nuclear Physics of Italy |
+| Securboration, Inc.                                        |
+| Wavestone.com                                              |
+| H3C Technologies Co., Limited                              |
+| Prodapt Solutions Private Limited                          |
+| Booz Allen Hamilton                                        |
+| Ascend.io                                                  |
+| Synx.co, Mexico                                            |
+| Neo4j                                                      |
+| Masvis, Italy                                              |
+| Posco ICT Co Ltd, Korea                                    |
+| TIAA, USA                                                  |
+| Hitachi Vantara                                            |
+| Sumo Logic                                                 |
+| Squirro.com                                                |
+| Unicredit Bank                                             |
+| Wipro.com                                                  |
+| AI Technologies.Co                                         |
+| Guild AI                                                   |
+| Atos.net                                                   |
+| Luure.ai                                                   |
+| Aleph Archives                                             |
+| Guavus - Thales Group                                      |
+| Splunk.com                                                 |
+| Intuit Inc.                                                |
+| Juniper Networks                                           |
+| Pratt & Whitney                                            |
+| Department for Work and Pensions (DWP), UK                 |
+| European Organization for Nuclear Research                 |
+| Booz Allen Hamilton                                        |
+| Kodops                                                     |
+| Siemens                                                    |
+| dahee.com.cn                                               |
+| Seven Principles AG                                        |
+| European Space Agency                                      |
+| Etstur                                                     |
+| Amrita Vishwa VidyaPeetham, Bangalore, India               |
+| National Institute of Nuclear Physics of Italy             |
 
 ### Academic organizations
 
-| Academic organizations (211) | 
-| :--- | 
-| The Chinese University of Hong Kong |
-| University of Utah |
-| Trinity College Dublin |
-| University of La Rochelle | 
-| Simula Research Lab | 
-| Indraprastha University | 
-| University of Hamburg| 
-| Guru Gobind Singh Indraprastha University |
-| Technische Universität Braunschweig, Germany |
-| INRIA Research Center |
-| The George Washington University|
-| UC Santa Barbara |
-| Wuhan University |
-| Universidad Católica San Pablo |
-| Fontys Tilburg |
-| Centrale Supelec |
-| Xi'an Jiao Tong University|
-| Innopolis University|
-| PARIS 8 University|
-| Nankai University |
-| University of Hyderabad |
-| BITS Pillani, India |
-| National Chung Hsing University |
-| Florida International University |
-| Anna University Chennai |
-| Fiducia & GAD IT AG |
-| Polytechnique Montreal |
-| Sungkyunkwan University |
-| European University of Madrid |
-| Fudan University |
-| Murdoch University, Australia |
-| UT Austin |
-| Ecole Polytechnique Paris |
-| East China Normal University |
-| Tsinghua University |
-| University College Dublin, Ireland |
-| IIT Guwahati |
-| National Institute of Informatics in Japan |
-| San Jose State University |
-| Conservatoire National des Arts et Métiers de Paris |
-| Hanoi University of Science and Technology |
-| FAST University |
-| JUST University |
-| Universidad Rafael Urdaneta | 
-| COMSATS University |
-| Indian Institute of Technology Patna |
-| Telecom Paristech |
-| Southern Connecticut State University |
-| Indian Institute of Technology BHU|
-| University of Milano-Bicocca |
+| Academic organizations (211)                                 |
+| :----------------------------------------------------------- |
+| The Chinese University of Hong Kong                          |
+| University of Utah                                           |
+| University of Oxford                                         |
+| The University of Texas                                      |
+| Georgia Tech                                                 |
+| Trinity College Dublin                                       |
+| University of La Rochelle                                    |
+| Simula Research Lab                                          |
+| Indraprastha University                                      |
+| University of Hamburg                                        |
+| Guru Gobind Singh Indraprastha University                    |
+| Technische Universität Braunschweig, Germany                 |
+| INRIA Research Center                                        |
+| The George Washington University                             |
+| UC Santa Barbara                                             |
+| Wuhan University                                             |
+| Universidad Católica San Pablo                               |
+| Fontys Tilburg                                               |
+| Centrale Supelec                                             |
+| Xi'an Jiao Tong University                                   |
+| Innopolis University                                         |
+| PARIS 8 University                                           |
+| Nankai University                                            |
+| University of Hyderabad                                      |
+| BITS Pillani, India                                          |
+| National Chung Hsing University                              |
+| Florida International University                             |
+| Anna University Chennai                                      |
+| Fiducia & GAD IT AG                                          |
+| Polytechnique Montreal                                       |
+| Sungkyunkwan University                                      |
+| European University of Madrid                                |
+| Fudan University                                             |
+| Murdoch University, Australia                                |
+| UT Austin                                                    |
+| Ecole Polytechnique Paris                                    |
+| East China Normal University                                 |
+| Tsinghua University                                          |
+| University College Dublin, Ireland                           |
+| IIT Guwahati                                                 |
+| National Institute of Informatics in Japan                   |
+| San Jose State University                                    |
+| Conservatoire National des Arts et Métiers de Paris          |
+| Hanoi University of Science and Technology                   |
+| FAST University                                              |
+| JUST University                                              |
+| Universidad Rafael Urdaneta                                  |
+| COMSATS University                                           |
+| Indian Institute of Technology Patna                         |
+| Telecom Paristech                                            |
+| Southern Connecticut State University                        |
+| Indian Institute of Technology BHU                           |
+| University of Milano-Bicocca                                 |
 | Fraunhofer Institute for Algorithms and Scientific Computing |
-| Grenoble INP, France |
-| EPFL |
-| International Technological University |
-| University of Greenwich |
-| IIT Kanpur |
-| Nanjing University | 
-| University of Chinese Academy of Sciences |
-| Sun Yat-Sen University |
-| The University of Melbourne |
-| Southwest Minzu University |
-| Arizona State University |
-| Tokyo City University |
-| Harbin Institute of Technology |
-| ETH Zurich |
-| Shanghai Jiao Tong University |
-| Concordia University |
-| King Mongkut's University of Technology Thonburi |
-| St. Pölten University of Applied Sciences |
-| Amravati University, India |
-| Beijing University of Posts and Telecommunications |
-| Queen's University, Canada |
-| National Research Nuclear University MEPhI |
-| Kanagawa Institute of Technology, Japan |
-| University of Massachusetts Amherst  |
+| Grenoble INP, France                                         |
+| EPFL                                                         |
+| International Technological University                       |
+| University of Greenwich                                      |
+| IIT Kanpur                                                   |
+| Nanjing University                                           |
+| University of Chinese Academy of Sciences                    |
+| Sun Yat-Sen University                                       |
+| The University of Melbourne                                  |
+| Southwest Minzu University                                   |
+| Arizona State University                                     |
+| Tokyo City University                                        |
+| Harbin Institute of Technology                               |
+| ETH Zurich                                                   |
+| Shanghai Jiao Tong University                                |
+| Concordia University                                         |
+| King Mongkut's University of Technology Thonburi             |
+| St. Pölten University of Applied Sciences                    |
+| Amravati University, India                                   |
+| Beijing University of Posts and Telecommunications           |
+| Queen's University, Canada                                   |
+| National Research Nuclear University MEPhI                   |
+| Kanagawa Institute of Technology, Japan                      |
+| University of Massachusetts Amherst                          |
 | North China University Of Water Resources And Electric Power |
-| University of Luxembourg |
-| Nanjing University of Posts and Telecommunications |
+| University of Luxembourg                                     |
+| Nanjing University of Posts and Telecommunications           |
 | China National Digital Switching System Engineering & Technological R&D Center |
-| İstanbul Okan University |
-| National University of Singapore |
-| University of Lethbridge |
-| Shiv Nadar University, India |
-| Federal University of Amazonas |
-| Beihang University |
-| KTH Royal Institute of Technology in Stockholm |
-| University of Aizu |
-| Anna University, India |
-| Kadir Has Üniversitesi |
-| Technische Universität Berlin |
-| Ecole Polytechnique de Montreal |
-| Mugla Sitki Kocman University, Turkey |
-| Instituto Federal do Sudeste de Minas Gerais |
-| InterMaths |
-| International University of Rabat |
-| Nagoya University, Japan |
-| Ben-Gurion University |
-| MVGR College of Engineering, Vizianagaram |
-| Northwestern Polytechnical University, China |
-| University Pierre and Marie CURIE, France |
-| Yonsei University |
-| SouthEast University |
-| Academy of Cryptogaphy Techniques, Vietnam |
-| Ryerson University |
-| University of Rhode Island |
+| İstanbul Okan University                                     |
+| National University of Singapore                             |
+| University of Lethbridge                                     |
+| Shiv Nadar University, India                                 |
+| Federal University of Amazonas                               |
+| Beihang University                                           |
+| KTH Royal Institute of Technology in Stockholm               |
+| University of Aizu                                           |
+| Anna University, India                                       |
+| Kadir Has Üniversitesi                                       |
+| Technische Universität Berlin                                |
+| Ecole Polytechnique de Montreal                              |
+| Mugla Sitki Kocman University, Turkey                        |
+| Instituto Federal do Sudeste de Minas Gerais                 |
+| InterMaths                                                   |
+| International University of Rabat                            |
+| Nagoya University, Japan                                     |
+| Ben-Gurion University                                        |
+| MVGR College of Engineering, Vizianagaram                    |
+| Northwestern Polytechnical University, China                 |
+| University Pierre and Marie CURIE, France                    |
+| Yonsei University                                            |
+| SouthEast University                                         |
+| Academy of Cryptogaphy Techniques, Vietnam                   |
+| Ryerson University                                           |
+| University of Rhode Island                                   |
 | Monterrey Institute of Technology and Higher Education, Mexico |
-| Ocean University of China |
-| Nanchang University |
-| Macquaire University |
-| Stockholm University, Sweden |
-| Stony Brook University, USA |
-| DRDO Organisation, India | 
-| University of Exeter |
-| Northeastern University of China |
-| ENSEEIHT, France | 
-| Southern Connecticut State University |
-| Information Technology University |
-| New York Institute of Technology |
-| McMaster University |
-| Vellore Institute of Technology |
-| Dublin Institute of Technology, Ireland |
-| Veermata Jijabai Technological Institute |
-| Xidian University |
-| Tongji University |
-| Kennesaw State University, USA | 
-| Peking University |
-| Università degli Studi di Milano, Italy |
-| Muğla Sıtkı Koçman University, Turkey |
-| University of Crete, Greece |
-| Universidad Politécnica de Madrid |
-| Civil Aviation University of China |
-| Southwest Jiaotong University, China |
-| University of Artois, France |
-| University of Science and Technology of Oran, Algeria |
-| University of San Francisco |
-| Rochester Institute of Technology |
-| Technological University Dublin, Ireland |
-| IMT Atlantique, France |
-| University of Pennsylvania |
-| Northwest Normal University, China |
-| Brown University |
-| National Chenchi University, Taiwan |
-| University of Mohaghegh Ardabili |
-| University of Jeddah |
-| University of Cambridge |
-| JSS Academy of Technical Education, India |
+| Ocean University of China                                    |
+| Nanchang University                                          |
+| Macquaire University                                         |
+| Stockholm University, Sweden                                 |
+| Stony Brook University, USA                                  |
+| DRDO Organisation, India                                     |
+| University of Exeter                                         |
+| Northeastern University of China                             |
+| ENSEEIHT, France                                             |
+| Southern Connecticut State University                        |
+| Information Technology University                            |
+| New York Institute of Technology                             |
+| McMaster University                                          |
+| Vellore Institute of Technology                              |
+| Dublin Institute of Technology, Ireland                      |
+| Veermata Jijabai Technological Institute                     |
+| Xidian University                                            |
+| Tongji University                                            |
+| Kennesaw State University, USA                               |
+| Peking University                                            |
+| Università degli Studi di Milano, Italy                      |
+| Muğla Sıtkı Koçman University, Turkey                        |
+| University of Crete, Greece                                  |
+| Universidad Politécnica de Madrid                            |
+| Civil Aviation University of China                           |
+| Southwest Jiaotong University, China                         |
+| University of Artois, France                                 |
+| University of Science and Technology of Oran, Algeria        |
+| University of San Francisco                                  |
+| Rochester Institute of Technology                            |
+| Technological University Dublin, Ireland                     |
+| IMT Atlantique, France                                       |
+| University of Pennsylvania                                   |
+| Northwest Normal University, China                           |
+| Brown University                                             |
+| National Chenchi University, Taiwan                          |
+| University of Mohaghegh Ardabili                             |
+| University of Jeddah                                         |
+| University of Cambridge                                      |
+| JSS Academy of Technical Education, India                    |
 | Indraprastha Institute of Information Technology Delhi, India |
-| R.V. College of Engineering (RVCE), India |
-| University of Waterloo |
-| National Chiao-Tung University, Taiwan |
-| Newcastle University, UK |
-| Purdue University |
+| R.V. College of Engineering (RVCE), India                    |
+| University of Waterloo                                       |
+| National Chiao-Tung University, Taiwan                       |
+| Newcastle University, UK                                     |
+| Purdue University                                            |
 | Daegu Gyeongbuk Institute of Science and Technology (DGIST), Korea |
-| University at Albany, SUNY |
-| Hunan University, China |
-| Tecnológico de Monterrey, Mexico |
-| Southwest University, China |
-| Kadir Has University, Turkey |
-| Symbiosis Institute of Computer Studies and Research, India |
-| Jawaharlal Nehru University, India |
-| RWTH Aachen University, German |
-| VIT University, India |
-| Nankai University |
-| University of Hong Kong |
-| Korea University |
-| University of California, Berkeley |
-| Brunel University London |
-| Indian Institute of Management Calcutta |
-| Hanyang University, Korea |
-| Sree Vidyanikethan Educational Institutions, India |
-| University of Newcastle, Australia |
-| University of South Florida |
-| University of Florida |
-| Southeast University, China |
-| University of Patras, Greece |
-| University of Maryland, Baltimore County |
-| Louisiana Tech University |
-| Far Eastern Federal University |
-| Politechnika Wrocławska, Poland |
+| University at Albany, SUNY                                   |
+| Hunan University, China                                      |
+| Tecnológico de Monterrey, Mexico                             |
+| Southwest University, China                                  |
+| Kadir Has University, Turkey                                 |
+| Symbiosis Institute of Computer Studies and Research, India  |
+| Jawaharlal Nehru University, India                           |
+| RWTH Aachen University, German                               |
+| VIT University, India                                        |
+| Nankai University                                            |
+| University of Hong Kong                                      |
+| Korea University                                             |
+| University of California, Berkeley                           |
+| Brunel University London                                     |
+| Indian Institute of Management Calcutta                      |
+| Hanyang University, Korea                                    |
+| Sree Vidyanikethan Educational Institutions, India           |
+| University of Newcastle, Australia                           |
+| University of South Florida                                  |
+| University of Florida                                        |
+| Southeast University, China                                  |
+| University of Patras, Greece                                 |
+| University of Maryland, Baltimore County                     |
+| Louisiana Tech University                                    |
+| Far Eastern Federal University                               |
+| Politechnika Wrocławska, Poland                              |
 | Baden-Wuerttemberg Cooperative State University Stuttgart, German |
-| Nanjing University of Aeronautics and Astronautics |
-| University of Virginia |
-| Universidade de Coimbra, Portugal |
-| Athlone Institute of Technology - AIT, Ireland |
-| University of Maryland's |
-| Zhejiang University |
-| Queen's University |
-| Jinan University, China |
-| Jiangnan University, China |
-| Universitas Katolik Parahyangan |
-| China University Application Center |
-| University of Toulouse, France |
-| Ecole Nationale des Sciences de l'Informatique |
-| Amrita Vishwa Vidyapeetham |
-| Università politecnica delle Marche |
-| Università degli Studi di Roma "Tor Vergata" |
-| University of Lincoln |
-| Louisville university |
-| Silesian University of Technology, Poland |
-| Mangalore university, Karnataka, India |
-| National Institute of Technology Calicut, India |
-| IMT Lille Douai, France |
-| United Technologies Research Center, Ireland |
-| Chongqing University, China |
-| Universidad ORT Uruguay |
-| Harvard University |
-| Chengdu University of science and technology |
-| SiChuan University |
-| Shandong Normal University |
-| Center China Normal university |
-| Shandong Normal University |
-| Covenant University, Nigeria |
+| Nanjing University of Aeronautics and Astronautics           |
+| University of Virginia                                       |
+| Universidade de Coimbra, Portugal                            |
+| Athlone Institute of Technology - AIT, Ireland               |
+| University of Maryland's                                     |
+| Zhejiang University                                          |
+| Queen's University                                           |
+| Jinan University, China                                      |
+| Jiangnan University, China                                   |
+| Universitas Katolik Parahyangan                              |
+| China University Application Center                          |
+| University of Toulouse, France                               |
+| Ecole Nationale des Sciences de l'Informatique               |
+| Amrita Vishwa Vidyapeetham                                   |
+| Università politecnica delle Marche                          |
+| Università degli Studi di Roma "Tor Vergata"                 |
+| University of Lincoln                                        |
+| Louisville university                                        |
+| Silesian University of Technology, Poland                    |
+| Mangalore university, Karnataka, India                       |
+| National Institute of Technology Calicut, India              |
+| IMT Lille Douai, France                                      |
+| United Technologies Research Center, Ireland                 |
+| Chongqing University, China                                  |
+| Universidad ORT Uruguay                                      |
+| Harvard University                                           |
+| Chengdu University of science and technology                 |
+| SiChuan University                                           |
+| Shandong Normal University                                   |
+| Center China Normal university                               |
+| Shandong Normal University                                   |
+| Covenant University, Nigeria                                 |
