@@ -6,7 +6,7 @@
 
 ### Industrial organizations
 
-| Industrial organizations (111)                             |
+| Industrial organizations (115)                             |
 | :--------------------------------------------------------- |
 | Microsoft Research                                         |
 | Microsoft, India                                           |
@@ -126,7 +126,7 @@
 
 ### Academic organizations
 
-| Academic organizations (211)                                 |
+| Academic organizations (220)                                 |
 | :----------------------------------------------------------- |
 | The Chinese University of Hong Kong                          |
 | University of Utah                                           |
