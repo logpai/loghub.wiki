@@ -119,6 +119,10 @@
 | Etstur                                                     |
 | Amrita Vishwa VidyaPeetham, Bangalore, India               |
 | National Institute of Nuclear Physics of Italy             |
+| Hanmail, Koera                                             |
+| Xenonstack                                                 |
+| Poscoict                                                   |
+| Tata Consultancy Services Limited (TCS)                    |
 
 ### Academic organizations
 
@@ -339,3 +343,8 @@
 | Center China Normal university                               |
 | Shandong Normal University                                   |
 | Covenant University, Nigeria                                 |
+| KAIST, Korea                                                 |
+| IUST University                                              |
+| Institute of Software Chinese Academy of Sciences            |
+| York Univesity, Canada                                       |
+| University of Science and Technology of China                |
