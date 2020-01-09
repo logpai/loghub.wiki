@@ -126,7 +126,7 @@
 
 ### Academic organizations
 
-| Academic organizations (220)                                 |
+| Academic organizations (222)                                 |
 | :----------------------------------------------------------- |
 | The Chinese University of Hong Kong                          |
 | University of Utah                                           |
@@ -348,3 +348,5 @@
 | Institute of Software Chinese Academy of Sciences            |
 | York Univesity, Canada                                       |
 | University of Science and Technology of China                |
+| South East European University                               |
+| The NorthCap University, India                               |              
