@@ -6,15 +6,28 @@
 
 ### Industrial organizations
 
-| Industrial organizations (116)                             |
+| Industrial organizations (117)                             |
 | :--------------------------------------------------------- |
 | Microsoft Research                                         |
 | Microsoft, India                                           |
-| Huawei                                                     |
-| VMWare Research                                            |
+| Nvidia                                                     |
 | IBM, India                                                 |
-| IBM, US                                                    |
+| Adobe Research                                             |
+| Huawei                                                     |
+| BMW                                                        |
+| Samsung R&D                                                |
+| Red Hat                                                    |
+| VMWare Research                                            |
+| Apache Metron                                              |
+| Splunk.com                                                 |
+| Linux Kernel Organization                                  |
+| International Cyber Security Federation                    |
+| Department for Work and Pensions (DWP), UK                 |
+| European Organization for Nuclear Research                 |
 | HSBC Hong Kong                                             |
+| UBS Card Center, Switzerland                               |
+| MasterCard                                                 |
+| IBM, US                                                    |
 | New Relic                                                  |
 | Toga Networks                                              |
 | Atos Bull                                                  |
@@ -32,7 +45,6 @@
 | Avalon Solutions                                           |
 | TMC, Netherlands                                           |
 | Aruba Networks                                             |
-| Samsung R&D                                                |
 | Renault                                                    |
 | Worldline                                                  |
 | Wipro Limited, Bangalore, India                            |
@@ -42,45 +54,36 @@
 | HCL Technologies                                           |
 | Micro Focus                                                |
 | Penta System Technology, Seoul                             |
-| UBS Card Center, Switzerland                               |
 | Revcon Oy                                                  |
 | Information & Data Security Solutions Co., Ltd.            |
 | Bigdatascienceresearch.com                                 |
 | Zebrium                                                    |
 | Cinimex Data Lab, Russia                                   |
-| Apache Metron                                              |
 | PingAn Group                                               |
 | China Mobile                                               |
 | Trend Micro                                                |
-| International Cyber Security Federation                    |
-| Red Hat                                                    |
+| JM Family Enterprises                                      |
 | Arista Networks                                            |
 | Ericsson                                                   |
 | Mobigen, Korean                                            |
 | Mediatek                                                   |
-| Linux Kernel Organization                                  |
 | NCS Pte Ltd, Singapore                                     |
 | Element AI                                                 |
 | China Unicom                                               |
 | Ilyeum Lab, France                                         |
-| MasterCard                                                 |
 | Unomaly.com                                                |
 | Accel Frontlline Limited                                   |
 | Rapid7                                                     |
 | DutchSec                                                   |
-| Nvidia                                                     |
 | Tata Consultancy Services Limited                          |
 | AITechnologies.co                                          |
 | Societe Generale Global Solutions Center, India            |
 | Stepxy.com                                                 |
 | Contact Centre Solutions                                   |
 | AsiaInfo Technologies Limited                              |
-| Adobe Research                                             |
-| JM Family Enterprises                                      |
-| BMW                                                        |
 | Scalian Groupe, France                                     |
 | Elastic.co                                                 |
-| Chinatelecom Fufu Information Technology                   |
+| China telecom Fufu Information Technology                  |
 | Business-intelligence of Oriental Nations Corporation Ltd. |
 | Securboration, Inc.                                        |
 | Wavestone.com                                              |
@@ -104,12 +107,9 @@
 | Luure.ai                                                   |
 | Aleph Archives                                             |
 | Guavus - Thales Group                                      |
-| Splunk.com                                                 |
 | Intuit Inc.                                                |
 | Juniper Networks                                           |
 | Pratt & Whitney                                            |
-| Department for Work and Pensions (DWP), UK                 |
-| European Organization for Nuclear Research                 |
 | Booz Allen Hamilton                                        |
 | Kodops                                                     |
 | Siemens                                                    |
@@ -123,27 +123,38 @@
 | Xenonstack                                                 |
 | Poscoict                                                   |
 | Tata Consultancy Services Limited (TCS)                    |
-| Gen Re                                                       |
+| Gen Re                                                     |
 
 ### Academic organizations
 
 | Academic organizations (231)                                 |
 | :----------------------------------------------------------- |
 | The Chinese University of Hong Kong                          |
-| University of Utah                                           |
 | University of Oxford                                         |
-| The University of Texas                                      |
+| University of California, Berkeley                           |
+| University of Washington                                     |
+| Harvard University                                           |
+| University of Cambridge                                      |
+| EPFL                                                         |
+| ETH Zurich                                                   |
+| Tsinghua University                                          |
+| KAIST, Korea                                                 |
+| University of Wisconsin–Madison                              |
+| INRIA Research Center                                        |
 | Georgia Tech                                                 |
+| The University of Texas                                      |
+| University of Waterloo                                       |
+| UC Santa Barbara                                             |
+| University of Maryland                                       |
 | Trinity College Dublin                                       |
+| University of Utah                                           |
 | University of La Rochelle                                    |
 | Simula Research Lab                                          |
 | Indraprastha University                                      |
 | University of Hamburg                                        |
 | Guru Gobind Singh Indraprastha University                    |
 | Technische Universität Braunschweig, Germany                 |
-| INRIA Research Center                                        |
 | The George Washington University                             |
-| UC Santa Barbara                                             |
 | Wuhan University                                             |
 | Universidad Católica San Pablo                               |
 | Fontys Tilburg                                               |
@@ -166,7 +177,6 @@
 | UT Austin                                                    |
 | Ecole Polytechnique Paris                                    |
 | East China Normal University                                 |
-| Tsinghua University                                          |
 | University College Dublin, Ireland                           |
 | IIT Guwahati                                                 |
 | National Institute of Informatics in Japan                   |
@@ -183,8 +193,7 @@
 | Indian Institute of Technology BHU                           |
 | University of Milano-Bicocca                                 |
 | Fraunhofer Institute for Algorithms and Scientific Computing |
-| Grenoble INP, France                                         |
-| EPFL                                                         |
+| Grenoble INP, France                                         
 | International Technological University                       |
 | University of Greenwich                                      |
 | IIT Kanpur                                                   |
@@ -195,8 +204,7 @@
 | Southwest Minzu University                                   |
 | Arizona State University                                     |
 | Tokyo City University                                        |
-| Harbin Institute of Technology                               |
-| ETH Zurich                                                   |
+| Harbin Institute of Technology                               
 | Shanghai Jiao Tong University                                |
 | Concordia University                                         |
 | King Mongkut's University of Technology Thonburi             |
@@ -276,11 +284,9 @@
 | National Chenchi University, Taiwan                          |
 | University of Mohaghegh Ardabili                             |
 | University of Jeddah                                         |
-| University of Cambridge                                      |
 | JSS Academy of Technical Education, India                    |
 | Indraprastha Institute of Information Technology Delhi, India |
 | R.V. College of Engineering (RVCE), India                    |
-| University of Waterloo                                       |
 | National Chiao-Tung University, Taiwan                       |
 | Newcastle University, UK                                     |
 | Purdue University                                            |
@@ -297,7 +303,6 @@
 | Nankai University                                            |
 | University of Hong Kong                                      |
 | Korea University                                             |
-| University of California, Berkeley                           |
 | Brunel University London                                     |
 | Indian Institute of Management Calcutta                      |
 | Hanyang University, Korea                                    |
@@ -316,7 +321,6 @@
 | University of Virginia                                       |
 | Universidade de Coimbra, Portugal                            |
 | Athlone Institute of Technology - AIT, Ireland               |
-| University of Maryland's                                     |
 | Zhejiang University                                          |
 | Queen's University                                           |
 | Jinan University, China                                      |
@@ -337,14 +341,12 @@
 | United Technologies Research Center, Ireland                 |
 | Chongqing University, China                                  |
 | Universidad ORT Uruguay                                      |
-| Harvard University                                           |
 | Chengdu University of science and technology                 |
 | SiChuan University                                           |
 | Shandong Normal University                                   |
 | Center China Normal university                               |
 | Shandong Normal University                                   |
 | Covenant University, Nigeria                                 |
-| KAIST, Korea                                                 |
 | IUST University                                              |
 | Institute of Software Chinese Academy of Sciences            |
 | York Univesity, Canada                                       |
@@ -355,9 +357,6 @@
 | University of Amsterdam                                      |
 | Tunisian School of Engineering                               |
 | Masaryk University, Czech Republic                           |
-| University of Washington                                     |
-| University of Wisconsin–Madison                              |
 | University of Bucharest                                      |
 | IIT Kharagpur                                                |
 | Christ University, India                                     |
-
