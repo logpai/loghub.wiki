@@ -6,7 +6,7 @@
 
 ### Industrial organizations
 
-| Industrial organizations (115)                             |
+| Industrial organizations (116)                             |
 | :--------------------------------------------------------- |
 | Microsoft Research                                         |
 | Microsoft, India                                           |
@@ -123,10 +123,11 @@
 | Xenonstack                                                 |
 | Poscoict                                                   |
 | Tata Consultancy Services Limited (TCS)                    |
+| Gen Re                                                       |
 
 ### Academic organizations
 
-| Academic organizations (222)                                 |
+| Academic organizations (231)                                 |
 | :----------------------------------------------------------- |
 | The Chinese University of Hong Kong                          |
 | University of Utah                                           |
@@ -349,4 +350,14 @@
 | York Univesity, Canada                                       |
 | University of Science and Technology of China                |
 | South East European University                               |
-| The NorthCap University, India                               |              
+| The NorthCap University, India                               |
+| University of Campinas                                       | 
+| University of Amsterdam                                      |
+| Tunisian School of Engineering                               |
+| Masaryk University, Czech Republic                           |
+| University of Washington                                     |
+| University of Wisconsin–Madison                              |
+| University of Bucharest                                      |
+| IIT Kharagpur                                                |
+| Christ University, India                                     |
+
