@@ -6,7 +6,7 @@
 
 ### Industrial organizations
 
-| Industrial organizations (117)                             |
+| Industrial organizations (123)                             |
 | :--------------------------------------------------------- |
 | Microsoft Research                                         |
 | Microsoft, India                                           |
@@ -124,10 +124,18 @@
 | Poscoict                                                   |
 | Tata Consultancy Services Limited (TCS)                    |
 | Gen Re                                                     |
+| Tableau Software, Salesforce                               | 
+| 7p-group, Seven Principles AG                              |
+| DIAT, Pune, India                                          |
+| VJTI college, Mumbai, India                                |
+| Kyushu Institute of Technology, Japan                      |
+| Siemens healthineers                                       |
+
+
 
 ### Academic organizations
 
-| Academic organizations (231)                                 |
+| Academic organizations (234)                                 |
 | :----------------------------------------------------------- |
 | The Chinese University of Hong Kong                          |
 | University of Oxford                                         |
@@ -360,3 +368,6 @@
 | University of Bucharest                                      |
 | IIT Kharagpur                                                |
 | Christ University, India                                     |
+| Zhengzhou University                                         |
+| Universidad Católica Boliviana "San Pablo"                   |
+| University François Rabelais of Tours, France                |       
