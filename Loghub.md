@@ -6,7 +6,7 @@
 
 ### Industrial organizations
 
-| Industrial organizations (123)                             |
+| Industrial organizations (127)                             |
 | :--------------------------------------------------------- |
 | Microsoft Research                                         |
 | Microsoft, India                                           |
@@ -130,12 +130,14 @@
 | VJTI college, Mumbai, India                                |
 | Kyushu Institute of Technology, Japan                      |
 | Siemens healthineers                                       |
-
-
+| trendmicro.com                                             |
+| orange                                                     |
+| aia.es                                                     | 
+| Cloudwise                                                  |
 
 ### Academic organizations
 
-| Academic organizations (234)                                 |
+| Academic organizations (235)                                 |
 | :----------------------------------------------------------- |
 | The Chinese University of Hong Kong                          |
 | University of Oxford                                         |
@@ -370,4 +372,6 @@
 | Christ University, India                                     |
 | Zhengzhou University                                         |
 | Universidad Católica Boliviana "San Pablo"                   |
-| University François Rabelais of Tours, France                |       
+| University François Rabelais of Tours, France                |  
+| SUTD                                                         |
+     
