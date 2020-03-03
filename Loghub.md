@@ -6,7 +6,7 @@
 
 ### Industrial organizations
 
-| Industrial organizations (127)                             |
+| Industrial organizations (129)                             |
 | :--------------------------------------------------------- |
 | Microsoft Research                                         |
 | Microsoft, India                                           |
@@ -62,7 +62,9 @@
 | PingAn Group                                               |
 | China Mobile                                               |
 | Trend Micro                                                |
+| Yandex													 |
 | JM Family Enterprises                                      |
+| Nihilent													 |
 | Arista Networks                                            |
 | Ericsson                                                   |
 | Mobigen, Korean                                            |
@@ -134,10 +136,12 @@
 | orange                                                     |
 | aia.es                                                     | 
 | Cloudwise                                                  |
+| privacy.com                                                |
+
 
 ### Academic organizations
 
-| Academic organizations (235)                                 |
+| Academic organizations (242)                                 |
 | :----------------------------------------------------------- |
 | The Chinese University of Hong Kong                          |
 | University of Oxford                                         |
@@ -374,4 +378,10 @@
 | Universidad Católica Boliviana "San Pablo"                   |
 | University François Rabelais of Tours, France                |  
 | SUTD                                                         |
-     
+| Chalmers University of technology 			       |
+| China Academy of Engineering Physics			       |
+| Korea university 				               |
+| New York University 					       |
+| University of Technology Sydney                              |
+| National Taiwan university 				       |
+| Belarusian State University         			       |
