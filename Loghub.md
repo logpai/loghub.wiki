@@ -6,7 +6,7 @@
 
 ### Industrial organizations
 
-| Industrial organizations (129)                             |
+| Industrial organizations (133)                             |
 | :--------------------------------------------------------- |
 | Microsoft Research                                         |
 | Microsoft, India                                           |
@@ -137,11 +137,16 @@
 | aia.es                                                     | 
 | Cloudwise                                                  |
 | privacy.com                                                |
+| railtown.ai                                                |
+| exeter.ac.uk                                               |
+| hitachivantara.com                                         |
+| opsramp.com                                                |
+
 
 
 ### Academic organizations
 
-| Academic organizations (242)                                 |
+| Academic organizations (250)                                 |
 | :----------------------------------------------------------- |
 | The Chinese University of Hong Kong                          |
 | University of Oxford                                         |
@@ -385,3 +390,12 @@
 | University of Technology Sydney                              |
 | National Taiwan university 				       |
 | Belarusian State University         			       |
+| Imperial College London                                      |
+| Rochester Institute of Technology, NY, USA                   |
+| Simon Fraser University                                      |
+| University of Oulu                                           |
+| Bahir Dar University                                         |
+| Addis Ababa University/AAiT                                  |
+| California State University Sacramento                       |
+| ITESO, Mexico                                                |
+
