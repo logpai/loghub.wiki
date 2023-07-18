@@ -1,7 +1,7 @@
 ## Organizations that request loghub datasets
 
-+ [Industrial organizations](#Industrial-organizations)
-+ [Academic organizations](#Academic-organizations)
++ [Industrial organizations](#industrial-organizations)
++ [Academic organizations](#academic-organizations)
 
 
 ### Industrial organizations
