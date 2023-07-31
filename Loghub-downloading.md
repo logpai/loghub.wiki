@@ -1,4 +1,4 @@
-## Organizations that request loghub datasets
+## Organizations that download loghub datasets
 
 + [Industrial organizations](#industrial-organizations)
 + [Academic organizations](#academic-organizations)
