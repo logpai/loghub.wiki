@@ -6,7 +6,7 @@
 
 ### Industrial organizations
 
-| Industrial organizations (133)                             |
+| Industrial organizations (158)                             |
 | :--------------------------------------------------------- |
 | Microsoft Research                                         |
 | Microsoft, India                                           |
@@ -141,12 +141,36 @@
 | exeter.ac.uk                                               |
 | hitachivantara.com                                         |
 | opsramp.com                                                |
-
+| capgemini.com                                              |
+| dynatrace.com |
+| uipath.com |
+| cristiesoftware.com |
+| Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK) |
+| analyticsplus.com | 
+| argus-sec.com |
+| Siemens Mobility |
+| NAV Portugal |
+| Gemini Consulting & Services |
+| Izel Technologies, Inc.  |
+| Shenzhen Stock Exchange |
+| Anlyz Cybersecure Private Limited |
+| Swisscom |
+| Ecquaria Technologies |
+| Synpulse.com |
+| Minsait.com |
+| Metmox: Cybersecurity Consulting Firm |
+| NEC Labs America |
+| catalit.com |
+| jmfamily.com  |
+| The Boeing Company |
+| Moadata Company |
+| Criluge.net |
+| Genesys.com |
 
 
 ### Academic organizations
 
-| Academic organizations (250)                                 |
+| Academic organizations (284)                                 |
 | :----------------------------------------------------------- |
 | The Chinese University of Hong Kong                          |
 | University of Oxford                                         |
@@ -154,7 +178,7 @@
 | University of Washington                                     |
 | Harvard University                                           |
 | University of Cambridge                                      |
-| EPFL                                                         |
+| The École polytechnique fédérale de Lausanne (EPFL)          |
 | ETH Zurich                                                   |
 | Tsinghua University                                          |
 | KAIST, Korea                                                 |
@@ -248,7 +272,7 @@
 | University of Aizu                                           |
 | Anna University, India                                       |
 | Kadir Has Üniversitesi                                       |
-| Technische Universität Berlin                                |
+| Technische Universität Berlin, Germany                                |
 | Ecole Polytechnique de Montreal                              |
 | Mugla Sitki Kocman University, Turkey                        |
 | Instituto Federal do Sudeste de Minas Gerais                 |
@@ -362,7 +386,6 @@
 | Universidad ORT Uruguay                                      |
 | Chengdu University of science and technology                 |
 | SiChuan University                                           |
-| Shandong Normal University                                   |
 | Center China Normal university                               |
 | Shandong Normal University                                   |
 | Covenant University, Nigeria                                 |
@@ -377,7 +400,7 @@
 | Tunisian School of Engineering                               |
 | Masaryk University, Czech Republic                           |
 | University of Bucharest                                      |
-| IIT Kharagpur                                                |
+| Indian Institute of Technology Kharagpur       |
 | Christ University, India                                     |
 | Zhengzhou University                                         |
 | Universidad Católica Boliviana "San Pablo"                   |
@@ -398,4 +421,38 @@
 | Addis Ababa University/AAiT                                  |
 | California State University Sacramento                       |
 | ITESO, Mexico                                                |
-
+| Darmstadt University of Applied Sciences, Germany |
+| Peter the Great St.Petersburg Polytechnic University |
+| Iran University of Science and Technology |
+| King AbdulAziz University |
+| University of Neuchâtel |
+| Old Dominion University |
+| University of California at Santa Barbara |
+| Changsha University of Science and Technology |
+| DePaul University, Chicago |
+| Dongguk University |
+| Czech Technical University in Prague |
+| University of Pristina, Kosovo |
+| Université Grenoble Alpes |
+| Michigan State university  |
+| Pennsylvania State University |
+| Guangzhou University |
+| Baekseok University |
+| University of Warwick, UK |
+| Changchun University of Science and Technology |
+| Wuhan University of Technology |
+|  Ss. Cyril and Methodius University  |
+| China University of Petroleum |
+| Higher School of Communication of Tunis (SUP'COM) |
+| Stanford University |
+| Western Governor's University |
+| University of Tunis El Manar |
+| State University of New York (SUNY), Binghamton |
+| Indian Institute of Technology Bhubaneswar, India |
+| Fraunhofer Institute for Digital Media Technology (IDMT) |
+| College Of Engineering Kalloopara |
+| Technical University of Kaiserslautern, Germany |
+| University of Electronic Science and Technology of China |
+| Nanjing University of Information Science & Technology |
+| Singapore Management University (SMU) |
+| Institute of Information Technology Hyderabad |
