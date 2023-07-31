@@ -6,7 +6,7 @@
 
 ### Industrial organizations
 
-| Industrial organizations (158)                             |
+| Industrial organizations (161)                             |
 | :--------------------------------------------------------- |
 | Microsoft Research                                         |
 | Microsoft, India                                           |
@@ -76,7 +76,7 @@
 | Unomaly.com                                                |
 | Accel Frontlline Limited                                   |
 | Rapid7                                                     |
-| DutchSec                                                   |
+| DutchSec.com                                                   |
 | Tata Consultancy Services Limited                          |
 | AITechnologies.co                                          |
 | Societe Generale Global Solutions Center, India            |
@@ -166,11 +166,14 @@
 | Moadata Company |
 | Criluge.net |
 | Genesys.com |
+| NC Contractor Pte Ltd |
+| Eurecom |
+| outscale.com |
 
 
 ### Academic organizations
 
-| Academic organizations (284)                                 |
+| Academic organizations (297)                                 |
 | :----------------------------------------------------------- |
 | The Chinese University of Hong Kong                          |
 | University of Oxford                                         |
@@ -456,3 +459,16 @@
 | Nanjing University of Information Science & Technology |
 | Singapore Management University (SMU) |
 | Institute of Information Technology Hyderabad |
+| Toronto Metropolitan University |
+| Shanghai Jiaotong University |
+| Fraunhofer Gesellschaft |
+| IF SUDESTE MG |
+| Fachhochschule St. Pölten |
+| University of Ottawa |
+| Military College of Signals |
+| University of Toronto |
+| Pohang University of Science and Technology |
+| Polytechnic University of Tirana |
+| University of Glasgow |
+| COMSATS University Islamabad |
+|  Tribhuvan University |
