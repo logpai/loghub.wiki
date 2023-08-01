@@ -1,4 +1,4 @@
-## An incomplete list of organizations that download loghub datasets (2018-2019)
+## Organizations that download loghub datasets (2018-2019)
 
 + [Industrial organizations](#industrial-organizations)
 + [Academic organizations](#academic-organizations)
